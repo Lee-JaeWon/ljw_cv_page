@@ -145,15 +145,19 @@
       {% endif %}
     </div>
 
-    <!-- Journal/Book title and date -->
+    <!-- Publication details and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
+    {% assign entry_note = entry.note | strip %}
     {% if entry.type == 'article' %}
       {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}<em>{{ entry.school }}</em>{% endcapture %}
+    {% elsif entry.type == 'unpublished' %}
+      {% assign entrytype = entry_note %}
+      {% assign entry_note = '' %}
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
@@ -181,9 +185,11 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    {% if entry_note != '' %}
+      <div class="periodical">
+        {{ entry_note }}
+      </div>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">
