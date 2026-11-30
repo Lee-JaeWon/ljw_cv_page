@@ -12,9 +12,6 @@
         <li class="about-news-item">
           <time class="about-news-date" datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
           <div>
-            {% if item.category %}
-              <span class="about-news-badge">{{ item.category | escape }}</span>
-            {% endif %}
             {% if item.inline %}
               {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
             {% else %}
