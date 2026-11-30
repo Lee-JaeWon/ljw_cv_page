@@ -7,4 +7,4 @@ published: true
 category: Research
 ---
 
-The [TeamField](https://jinxxo-j.github.io/TeamField/) project page is now live.
+The [TeamField](https://jinxxo-j.github.io/TeamField/) project page is now live (2nd author).
