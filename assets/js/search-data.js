@@ -30,7 +30,16 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ljw_cv_page/cv/";
           },
-        },{id: "projects-development-of-cooperate-mapping-environment-recognition-and-autonomous-driving-technology-for-multi-mobile-robots-operating-in-large-scale-indoor-workspace",
+        },{id: "news-joined-the-physical-ai-foundation-model-project-as-a-primary-contributor",
+          title: 'Joined the Physical AI foundation model project as a primary contributor.',
+          description: "",
+          section: "News",},{id: "news-graph-gsreg-was-published-in-the-eccv-2026-proceedings",
+          title: 'Graph-GSReg was published in the ECCV 2026 proceedings.',
+          description: "",
+          section: "News",},{id: "news-the-teamfield-project-page-is-now-live",
+          title: 'The TeamField project page is now live.',
+          description: "",
+          section: "News",},{id: "projects-development-of-cooperate-mapping-environment-recognition-and-autonomous-driving-technology-for-multi-mobile-robots-operating-in-large-scale-indoor-workspace",
           title: 'Development of Cooperate Mapping, Environment Recognition and Autonomous Driving Technology for Multi Mobile...',
           description: "2023.04.01 - 2026.12.31 · MOTIE / KEIT funded project",
           section: "Projects",handler: () => {
