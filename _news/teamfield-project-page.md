@@ -1,10 +1,10 @@
 ---
 layout: post
-title: TeamField project page
+title: TeamField under review
 date: 2026-11-26 12:00:00 +0900
 inline: true
 published: true
 category: Research
 ---
 
-The [TeamField](https://jinxxo-j.github.io/TeamField/) project page is now live (2nd author).
+[TeamField](https://jinxxo-j.github.io/TeamField/) is under review (2nd author).
