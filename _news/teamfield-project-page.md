@@ -3,7 +3,7 @@ layout: post
 title: TeamField under review
 date: 2026-11-26 12:00:00 +0900
 inline: true
-published: true
+published: false
 category: Research
 ---
 
