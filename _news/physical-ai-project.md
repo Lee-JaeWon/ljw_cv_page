@@ -3,6 +3,7 @@ layout: post
 title: Physical AI foundation model project
 date: 2026-09-01 12:00:00 +0900
 inline: true
+published: true
 category: Project
 ---
 

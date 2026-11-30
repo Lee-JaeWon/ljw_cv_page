@@ -3,6 +3,7 @@ layout: post
 title: TeamField project page
 date: 2026-11-26 12:00:00 +0900
 inline: true
+published: true
 category: Research
 ---
 
