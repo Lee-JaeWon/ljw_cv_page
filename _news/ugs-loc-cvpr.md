@@ -7,4 +7,4 @@ published: true
 category: Publication
 ---
 
-One paper accepted to [CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Rethinking_Pose_Refinement_in_3D_Gaussian_Splatting_under_Pose_Prior_and_Geometric_Uncertainty_CVPR_2026_paper.html).
+One paper accepted to [CVPR 2026](https://arxiv.org/abs/2603.16538).
