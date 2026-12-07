@@ -37,8 +37,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am Jaewon Lee, a Ph.D. student in Electrical and Electronic Engineering at Yonsei University and a member of [CILAB](https://cilab.yonsei.ac.kr/).
+Hello, I am Jaewon Lee, a Ph.D. student in Electrical and Electronic Engineering at Yonsei University and a member of [CILAB](https://cilab.yonsei.ac.kr/).
 
-My research focuses on Multi-Robot Systems, 3D Scene Representation, and Reinforcement Learning.
+My research interests lie in Robotics, particularly in Reinforcement Learning, 3D Vision, and Multi-Robot Cooperation.
 
-This site contains publications, project summaries, and my academic CV.
+This website provides information about my publications, research projects, academic background, and CV.
