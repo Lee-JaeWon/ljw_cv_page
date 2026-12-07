@@ -30,11 +30,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ljw_cv_page/cv/";
           },
-        },{id: "news-ugs-loc-was-accepted-to-cvpr-2026-2nd-author",
-          title: 'UGS-Loc was accepted to CVPR 2026 (2nd author).',
+        },{id: "news-one-paper-accepted-to-icra-2025",
+          title: 'One paper accepted to ICRA 2025.',
           description: "",
-          section: "News",},{id: "news-graph-gsreg-was-accepted-to-eccv-2026-1st-author",
-          title: 'Graph-GSReg was accepted to ECCV 2026 (1st author).',
+          section: "News",},{id: "news-one-paper-accepted-to-cvpr-2026",
+          title: 'One paper accepted to CVPR 2026.',
+          description: "",
+          section: "News",},{id: "news-one-paper-accepted-to-eccv-2026",
+          title: 'One paper accepted to ECCV 2026.',
           description: "",
           section: "News",},{id: "projects-development-of-cooperate-mapping-environment-recognition-and-autonomous-driving-technology-for-multi-mobile-robots-operating-in-large-scale-indoor-workspace",
           title: 'Development of Cooperate Mapping, Environment Recognition and Autonomous Driving Technology for Multi Mobile...',
