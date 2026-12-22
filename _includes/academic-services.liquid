@@ -1,14 +1,9 @@
 <section class="mt-4" aria-labelledby="academic-services">
-  {% if include.heading_level == 3 %}
-    <h3 class="mb-1" id="academic-services">Academic Services</h3>
-  {% else %}
-    <h2 class="mb-1" id="academic-services">Academic Services</h2>
-  {% endif %}
-  {% unless include.hide_heading_rule %}
-    <hr class="mt-0 mb-2">
-  {% endunless %}
-  <p class="mb-0">
-    <strong>Reviewer</strong><br>
-    ICRA 2026, ICRA 2027
-  </p>
+  <h2 class="mb-1" id="academic-services">Academic Services</h2>
+  {% for entry in site.data.cv.cv.sections['Academic Services'] %}
+    <p class="mb-0">
+      <strong>{{ entry.label }}</strong><br>
+      {{ entry.details }}
+    </p>
+  {% endfor %}
 </section>

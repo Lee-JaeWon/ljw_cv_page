@@ -67,4 +67,4 @@ nav_order: 3
 
 <hr class="mt-4 mb-0">
 
-{% include academic-services.liquid hide_heading_rule=true %}
+{% include academic-services.liquid %}
