@@ -23,7 +23,8 @@ nav_order: 3
 
 {% assign awards = site.data.cv.cv.sections.Awards %}
 {% if awards and awards.size > 0 %}
-  <div class="awards-section mt-5">
+  <hr class="mt-4 mb-0">
+  <div class="awards-section mt-4">
     <h2 class="mb-3">Awards</h2>
     <div class="award-list">
       {% for award in awards %}
@@ -64,4 +65,6 @@ nav_order: 3
   </div>
 {% endif %}
 
-{% include academic-services.liquid %}
+<hr class="mt-4 mb-0">
+
+{% include academic-services.liquid hide_heading_rule=true %}
