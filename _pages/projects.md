@@ -63,3 +63,5 @@ nav_order: 3
 
   </div>
 {% endif %}
+
+{% include academic-services.liquid %}
