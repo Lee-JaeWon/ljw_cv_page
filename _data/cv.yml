@@ -34,7 +34,12 @@ cv:
         start_date: 2024-03
 
     Awards:
-      - title: ICCV 2023 SLAM Challenge
+      - title: Outstanding Research Report Award (First Prize)
+        date: 2026
+        awarder: Yonsei University
+        summary: BK21 International Joint Research Program for Next-Generation Researchers I
+
+      - title: SLAM Challenge (Fourth Place)
         authors:
           - Taeyoung Kim
           - <u>Jaewon Lee</u> # 밑줄 처리
@@ -42,7 +47,7 @@ cv:
           - Euntai Kim
         date: 2023
         awarder: ICCV
-        summary: Fourth place in the LiDAR-Inertial Track.
+        summary: LiDAR-Inertial Track
 
       - title: Undergraduate Paper Award
         authors:
@@ -54,7 +59,7 @@ cv:
         date: 2023
         awarder: ICROS
         url: http://2023.icros.org/?page_id=61
-        summary: Awarded for the paper "Autonomous Multi-Robot Parking System."
+        summary: Awarded for the paper “Autonomous Multi-Robot Parking System.”
 
     Publications:
       - title: "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields"
