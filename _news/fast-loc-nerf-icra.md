@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Fast Global Localization on Neural Radiance Field accepted to ICRA 2025
+title: Fast Global Localization on Neural Radiance Field
 date: 2025-01-30 12:00:00 +0900
 inline: true
 published: true

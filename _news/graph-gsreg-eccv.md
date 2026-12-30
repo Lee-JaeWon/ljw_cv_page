@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Graph-GSReg accepted to ECCV 2026
+title: "Graph-GSReg: Leveraging 3D Scene Graphs for Gaussian Splatting Registration"
 date: 2026-06-18 12:00:00 +0900
 inline: true
 published: true

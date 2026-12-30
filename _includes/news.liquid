@@ -7,13 +7,16 @@
 
   <section class="about-news" aria-labelledby="news-heading">
     <h2 class="about-news-heading" id="news-heading">News</h2>
-    <ul class="about-news-list" role="list">
+    <ul class="about-news-list" role="list" tabindex="0" aria-labelledby="news-heading">
       {% for item in news limit: news_limit %}
         <li class="about-news-item">
           <time class="about-news-date" datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
           <div>
             {% if item.inline %}
               {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+              {% if item.category == 'Publication' %}
+                <small class="about-news-paper">{{ item.title | escape }}</small>
+              {% endif %}
             {% else %}
               <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
             {% endif %}

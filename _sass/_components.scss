@@ -136,24 +136,60 @@ ul.task-list input[type="checkbox"] {
 }
 
 .about-news-list {
+  max-height: 10.625rem;
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
   margin: 0;
   padding: 0;
   list-style: none;
   border-top: 1px solid var(--global-divider-color);
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: var(--global-divider-color);
+    border-radius: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--global-text-color-light);
+    border-radius: 4px;
+  }
+
+  @supports not selector(::-webkit-scrollbar) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--global-text-color-light) var(--global-divider-color);
+  }
 }
 
 .about-news-item {
   display: grid;
   grid-template-columns: 5.25rem minmax(0, 1fr);
   gap: 0.5rem;
+  min-height: 3.5rem;
+  align-content: center;
   align-items: baseline;
-  padding: 0.5rem 0;
+  padding: 0.5rem 0.75rem 0.5rem 0;
   border-bottom: 1px solid var(--global-divider-color);
   font-size: 0.875rem;
 }
 
 .about-news-date {
   font-weight: 600;
+}
+
+.about-news-paper {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  opacity: 0.8;
 }
 
 // Projects

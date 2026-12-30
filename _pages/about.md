@@ -29,7 +29,6 @@ social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: true
-  limit: 3
 
 latest_posts:
   enabled: false
