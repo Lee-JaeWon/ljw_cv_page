@@ -59,10 +59,10 @@
         {% assign author_is_self = false %}
         {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^0-9,]', '' -%}
         {%- assign author_last_html = author.last | regex_replace: '([*∗†‡§¶‖&^0-9,]+)', '<sup>\1</sup>' -%}
-        {% if site.scholar.last_name contains author_last_name %}
-          {% if site.scholar.first_name contains author.first %}
+        {% if site.scholar.last_name contains author_last_name -%}
+          {% if site.scholar.first_name contains author.first -%}
             {% assign author_is_self = true %}
-          {% endif %}
+          {%- endif %}
         {%- endif -%}
         {% assign coauthor_url = null %}
         {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
@@ -72,7 +72,7 @@
               {%- assign coauthor_url = coauthor.url -%}
               {% break %}
             {%- endif -%}
-          {% endfor %}
+          {%- endfor %}
         {%- endif -%}
 
         {%- if forloop.length > 1 -%}
@@ -100,23 +100,24 @@
       {% endfor %}
       {%- assign more_authors = author_array_size | minus: author_array_limit -%}
 
-      {%- assign more_authors_hide = more_authors | append: ' more author' -%}
-      {% if more_authors > 0 %}
+      {%- if more_authors > 0 -%}
+        {% assign more_authors_label = more_authors | append: ' more author' %}
         {%- if more_authors > 1 -%}
-          {% assign more_authors_hide = more_authors_hide | append: 's' %}
+          {% assign more_authors_label = more_authors_label | append: 's' %}
         {%- endif -%}
-        {% assign more_authors_show = '' %}
-        {%- for author in entry.author_array offset: author_array_limit -%}
-          {% assign more_authors_show = more_authors_show | append: author.first | append: ' ' | append: author.last %}
-          {% unless forloop.last %}
-            {% assign more_authors_show = more_authors_show | append: ', ' %}
-          {% endunless %}
-        {%- endfor -%}
-        {%- assign more_authors_show = more_authors_show | regex_replace: '([*∗†‡§¶‖&^0-9,]+)', '<sup>\1</sup>' -%}
-        , and
+        {% assign more_authors_hide = 'and ' | append: more_authors_label %}
+        {%- capture more_authors_show -%}
+          {%- for author in entry.author_array offset: author_array_limit -%}
+            {%- if forloop.last %}and {% endif -%}
+            {%- assign author_last_html = author.last | regex_replace: '([*∗†‡§¶‖&^0-9,]+)', '<sup>\1</sup>' -%}
+            {{- author.first | append: ' ' | append: author_last_html | strip -}}
+            {%- unless forloop.last %}, {% endunless -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+        ,
         <span
           class="more-authors"
-          title="click to view {{ more_authors_hide }}"
+          title="click to view {{ more_authors_label }}"
           onclick="
               var element = $(this);
               element.attr('title', '');
